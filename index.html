@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buscador de Series</title>
+  <link rel="stylesheet" href="scss/index.css" />
+  <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+  
+</head>
+<body>
+  <header>
+    <h1>🎬 Buscador de Series</h1>
+  </header>
+
+  <main>
+    <section aria-label="Formulario de búsqueda">
+      <form id="searchForm">
+        <label for="searchInput">Buscar serie:</label>
+        <input type="text" id="searchInput" name="search" required placeholder="Coloca el nombre"/>
+        <button type="submit">Buscar</button>
+      </form>
+    </section>
+
+    <section id="resultsSection" aria-label="Resultados de búsqueda">
+      <div id="results"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Desarrollado por Luis ✨ | Datos vía <a href="https://www.tvmaze.com/api" target="_blank" rel="noopener">TVmaze API</a></p>
+  </footer>
+  
+  <script src="js/index.js"></script>
+  
+  
+</body>
+</html>
